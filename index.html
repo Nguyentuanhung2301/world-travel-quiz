@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>World Travel Quiz</title>
+
+    <!-- Google Font -->
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+          rel="stylesheet">
+
+    <!-- CSS -->
+
+    <link rel="stylesheet"
+          href="css/style.css">
+
+    <link rel="stylesheet"
+          href="css/intro.css">
+
+    <link rel="stylesheet"
+          href="css/map.css">
+
+    <link rel="stylesheet"
+          href="css/popup.css">
+
+    <link rel="stylesheet"
+          href="css/ending.css">
+
+    <link rel="stylesheet"
+          href="css/animation.css">
+
+    <link rel="stylesheet" 
+          href="css/end.css">
+
+</head>
+
+<body>
+
+    <!-- Intro -->
+
+    <section id="intro-screen">
+
+        <div class="intro-container">
+
+            <div class="logo">
+
+                🌍
+
+            </div>
+
+            <h1>
+
+                WORLD TRAVEL QUIZ
+
+            </h1>
+
+            <p>
+
+                Khám phá thế giới thông qua những câu hỏi thú vị
+
+            </p>
+
+            <div class="guide">
+
+                <p>📍 Có 20 quốc gia để khám phá</p>
+
+                <p>📖 Mỗi quốc gia có 1 câu hỏi</p>
+
+            </div>
+
+            <button id="startBtn">
+
+                BẮT ĐẦU HÀNH TRÌNH
+
+            </button>
+
+        </div>
+
+    </section>
+
+<!-- MAP -->
+
+<section id="game-screen">
+
+    <header class="top-bar">
+
+        <h2>🌍 WORLD TRAVEL QUIZ</h2>
+
+        <div class="progress">
+            Đã khám phá
+            <span id="progressText">0 / 20</span>
+        </div>
+
+    </header>
+
+    <div id="map-wrapper">
+
+        <img
+            id="world-map"
+            src="assets/images/world-map.jpg"
+            alt="World Map">
+
+        <div id="marker-layer"></div>
+
+    </div>
+
+    <section id="game-screen">
+
+        <button id="musicBtn" class="music-btn">
+
+            🔊
+
+        </button>
+
+        <div id="map-container">
+
+        ...
+
+    </section>
+
+<!-- POPUP -->
+
+<section id="popup-screen">
+
+    <div class="popup">
+
+        <h2 id="countryTitle"></h2>
+
+        <h3 id="questionNumber"></h3>
+
+        <p id="questionText"></p>
+
+        <div id="answers"></div>
+
+        <p id="message"></p>
+
+        <div class="popup-buttons">
+
+            <button id="submitAnswer">
+                Xác nhận
+            </button>
+
+            <button id="closePopup">
+                Đóng
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+    <!-- END -->
+
+    <section id="end-screen">
+
+    <div class="end-box">
+
+        <h1>🎉 Chúc mừng 🎉</h1>
+
+        <p>
+
+            Bạn đã hoàn thành tất cả 20 câu hỏi!
+
+        </p>
+
+        <button onclick="location.reload()">
+
+            Chơi lại
+
+        </button>
+
+    </div>
+
+    </section>
+
+    <!-- Audio -->
+<audio id="bgMusic" src="assets/audio/background.mp3" loop></audio>
+
+<audio id="correctSound" src="assets/audio/correct.mp3"></audio>
+
+<audio id="wrongSound" src="assets/audio/wrong.mp3"></audio>
+
+<audio id="finishSound" src="assets/audio/finish.mp3"></audio>
+
+    <script src="js/sound.js"></script> 
+    <script src="js/countries.js"></script>
+    <script src="js/questions.js"></script>
+    <script src="js/popup.js"></script>
+    <script src="js/script.js"></script>
+    <script src="js/end.js"></script>
+</body>
+
+</html>

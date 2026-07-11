@@ -1,0 +1,35 @@
+*{
+
+    margin:0;
+
+    padding:0;
+
+    box-sizing:border-box;
+
+}
+
+body{
+
+    font-family:"Poppins",sans-serif;
+
+    overflow:hidden;
+
+    background:#EAF7FF;
+
+}
+
+button{
+
+    cursor:pointer;
+
+    font-family:inherit;
+
+}
+
+section{
+
+    width:100vw;
+
+    height:100vh;
+
+}
